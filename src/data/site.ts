@@ -141,12 +141,14 @@ export const projects = [
   {
     icon: Briefcase,
     title: "CareerLaunchpad",
+    label: "Team project",
     text: "Career guidance and job matching platform with a normalized MySQL database and skill-based matching queries.",
     tags: ["Python", "MySQL"],
   },
   {
     icon: ChartColumn,
     title: "Olist Data Warehouse & Dashboard",
+    label: "Team project",
     text: "Star-schema warehouse built from a 100K+ record e-commerce dataset, with ETL pipelines and a Power BI dashboard.",
     tags: ["SQL Server", "SSIS", "SSAS", "Power BI"],
   },

@@ -132,6 +132,7 @@ export default function Home() {
             <li key={project.title} className="card flex flex-col p-6 lg:p-8">
               <IconBadge icon={project.icon} />
               <h3 className="mt-5 text-lg font-semibold">{project.title}</h3>
+              {project.label && <p className="mt-1 text-sm font-medium text-accent">{project.label}</p>}
               <p className="mt-3 mb-8 flex-1 text-muted">{project.text}</p>
               <Chips items={project.tags} />
             </li>
